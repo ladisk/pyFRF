@@ -54,6 +54,7 @@ dev = [
 
 [project.urls]
 homepage = "https://github.com/ladisk/pyFRF"
+Ladisk = "https://www.ladisk.si/?what=incfl&flnm=software.php"
 documentation = "https://pyfrf.readthedocs.io/en/latest/"
 source = "https://github.com/sdypy/sdypy-FRF"
 issues = "https://github.com/sdypy/sdypy-FRF/issues"
